@@ -178,7 +178,7 @@ export function App() {
                     ({weddingData.malayalamDate})
                   </div>
                   <div className="section-subtitle">
-                    Wedding Ritual: {weddingData.invitation.ceremonyTime}
+                    Wedding Ceremony: {weddingData.invitation.ceremonyTime}
                   </div>
                 </div>
 

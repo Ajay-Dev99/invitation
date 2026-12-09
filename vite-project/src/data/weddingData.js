@@ -68,7 +68,7 @@ export const weddingData = {
       title: 'Wedding',
       location: "Bride's House, Peruvayalkuni, Thuvvappara",
       description:
-        'On Sunday, January 24, 2027 (1202 Makaram 10), it is our big thing! The wedding ritual takes place between 11:00 AM and 12:00 PM. Please come bless us as we tie the knot.',
+        'On Sunday, January 24, 2027 (1202 Makaram 10), we are getting married! Our wedding ceremony takes place between 11:00 AM and 12:00 PM. Please join us and bless us as we tie the knot.',
       attire: 'Wedding Ceremony',
     },
     {
