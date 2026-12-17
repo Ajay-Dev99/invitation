@@ -184,9 +184,8 @@ export const weddingData = {
   ],
 
   music: {
-    title: 'La Vie En Harmonie',
-    artist: 'Ambient Wedding Piano & Strings',
-    // Optional: drop an MP3 into public/music/wedding-theme.mp3 and set customAudioUrl: '/music/wedding-theme.mp3'
-    customAudioUrl: '',
+    title: 'Our Wedding Song',
+    artist: 'Ajay Dev & Vismaya',
+    customAudioUrl: '/music/music.mpeg',
   },
 };
