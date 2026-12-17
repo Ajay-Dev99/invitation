@@ -404,6 +404,7 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
 }
 
 /* ---------- Countdown ---------- */
@@ -530,6 +531,7 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   transition: transform 0.6s ease;
 }
 
@@ -694,15 +696,11 @@ a {
   box-shadow: var(--shadow-soft);
 }
 
-.gallery-item.is-wide {
-  grid-column: span 2;
-  aspect-ratio: 16 / 10;
-}
-
 .gallery-item img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 25%;
   transition: transform 0.55s ease;
 }
 
@@ -1076,7 +1074,8 @@ a {
 
   .gallery-item.is-wide {
     grid-column: span 2;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: auto;
+    height: 100%;
   }
 
   .music-pill {

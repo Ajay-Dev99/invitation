@@ -308,7 +308,7 @@ export function App() {
           {weddingData.displayDate} · {weddingData.hashtag}
         </p>
         <p className="section-subtitle">
-          With love, {weddingData.coupleNames}
+          With love, Ajay and Vismaya
         </p>
       </footer>
 
