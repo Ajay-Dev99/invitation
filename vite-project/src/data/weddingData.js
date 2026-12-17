@@ -49,7 +49,8 @@ export const weddingData = {
     ceremonyTime: '11:00 AM – 12:00 PM',
     receptionTime: 'Wedding Sadya following Muhoortham',
     dressCode: 'Traditional Kerala / Festive Attire',
-    mapUrl: 'https://maps.google.com/?q=Chemanchery+Thuvvappara+Kerala',
+    mapUrl: 'https://maps.app.goo.gl/i8D8ByE4EUvzbcWd8?g_st=iw',
+    groomMapUrl: 'https://maps.app.goo.gl/TCduyPUEPcCyfwcX7',
   },
 
   events: [
@@ -61,6 +62,7 @@ export const weddingData = {
       description:
         "For guests from the bride's side—join us the day before the wedding on Saturday, January 23, 2027 from 3:30 PM onwards at the bride's house for an evening of celebration and warm gatherings.",
       attire: "Bride's Side · Pre-Wedding",
+      mapUrl: 'https://maps.app.goo.gl/i8D8ByE4EUvzbcWd8?g_st=iw',
     },
     {
       id: 'ceremony',
@@ -70,6 +72,7 @@ export const weddingData = {
       description:
         'On Sunday, January 24, 2027 (1202 Makaram 10), we are getting married! Our wedding ceremony takes place between 11:00 AM and 12:00 PM. Please join us and bless us as we tie the knot.',
       attire: 'Wedding Ceremony',
+      mapUrl: 'https://maps.app.goo.gl/i8D8ByE4EUvzbcWd8?g_st=iw',
     },
     {
       id: 'reception',
@@ -79,6 +82,7 @@ export const weddingData = {
       description:
         "For guests from the groom's side—join us on the wedding day evening, Sunday, January 24, 2027 from 5:00 PM onwards, for our evening reception and celebration.",
       attire: "Groom's Side · Evening",
+      mapUrl: 'https://maps.app.goo.gl/TCduyPUEPcCyfwcX7',
     },
   ],
 

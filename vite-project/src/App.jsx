@@ -266,7 +266,29 @@ export function App() {
                     <p className="event-location">{event.location}</p>
                     <p className="event-desc">{event.description}</p>
                   </div>
-                  <div className="event-attire">{event.attire}</div>
+                  <div
+                    className="event-attire"
+                    style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem' }}
+                  >
+                    <span>{event.attire}</span>
+                    {event.mapUrl && (
+                      <a
+                        href={event.mapUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '0.3rem',
+                          color: 'var(--gold)',
+                          fontWeight: 600,
+                        }}
+                      >
+                        <MapPinIcon size={14} />
+                        Directions
+                      </a>
+                    )}
+                  </div>
                 </article>
               ))}
             </div>

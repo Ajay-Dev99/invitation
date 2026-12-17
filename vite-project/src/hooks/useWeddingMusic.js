@@ -136,9 +136,12 @@ export function useWeddingMusic(customAudioUrl = '') {
         if (!audioRef.current) {
           const audio = new Audio(customAudioUrl);
           audio.loop = true;
+          audio.muted = isMuted;
           audio.volume = isMuted ? 0 : 0.65;
           audioRef.current = audio;
         }
+        audioRef.current.muted = isMuted;
+        audioRef.current.volume = isMuted ? 0 : 0.65;
         await audioRef.current.play();
         setIsPlaying(true);
         return;
@@ -167,21 +170,22 @@ export function useWeddingMusic(customAudioUrl = '') {
   }, [isPlaying, pause, play]);
 
   const toggleMute = useCallback(() => {
-    setIsMuted((prev) => {
-      const next = !prev;
-      if (audioRef.current) {
-        audioRef.current.volume = next ? 0 : 0.65;
-      }
-      if (ctxRef.current && masterGainRef.current && isPlayingRef.current) {
-        masterGainRef.current.gain.setTargetAtTime(
-          next ? 0.0001 : 0.65,
-          ctxRef.current.currentTime,
-          0.1
-        );
-      }
-      return next;
-    });
-  }, []);
+    const next = !isMuted;
+    setIsMuted(next);
+
+    if (audioRef.current) {
+      audioRef.current.muted = next;
+      audioRef.current.volume = next ? 0 : 0.65;
+    }
+
+    if (ctxRef.current && masterGainRef.current && isPlayingRef.current) {
+      masterGainRef.current.gain.setTargetAtTime(
+        next ? 0.0001 : 0.65,
+        ctxRef.current.currentTime,
+        0.05
+      );
+    }
+  }, [isMuted]);
 
   useEffect(() => {
     return () => {
